@@ -1,12 +1,12 @@
-# The release workflow of aslamanver/text-watcher updates version and sha256.
+# The release workflow of aslamanver/textwatcher updates version and sha256.
 cask "textwatcher" do
   version "1.1"
   sha256 "19134c48269ae1239d08388b739a86bad17239d1baf598e9129f2f4ab4aa8169"
 
-  url "https://github.com/aslamanver/text-watcher/releases/download/v#{version}/TextWatcher.zip"
+  url "https://github.com/aslamanver/textwatcher/releases/download/v#{version}/TextWatcher.zip"
   name "TextWatcher"
   desc "Corrects spelling and grammar in any app"
-  homepage "https://github.com/aslamanver/text-watcher"
+  homepage "https://github.com/aslamanver/textwatcher"
 
   depends_on macos: :sonoma
 
