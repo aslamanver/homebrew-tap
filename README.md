@@ -15,4 +15,4 @@ After installing TextWatcher, open it from Applications. The app is signed but n
 |---|---|
 | `gdmon` | [GDMon](https://github.com/aslamanver/gdmon): A fast, lightweight Google Drive sync CLI that respects ignore rules, handles multiple accounts, and transfers files in parallel written in Rust. |
 
-After installing GDMon, go to the folder you want to sync and run `gdmon --setup`.
+After installing GDMon, go to the folder you want to sync and run `gdmon --setup`. To uninstall it, run `gdmon --uninstall` first, which removes your sign-ins and history, and then `brew uninstall gdmon`.

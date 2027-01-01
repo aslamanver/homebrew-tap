@@ -35,7 +35,9 @@ class Gdmon < Formula
       To start, go to the folder you want to sync and run:
         gdmon --setup
 
-      Your sign-ins and settings are in ~/.gdmon. Homebrew does not remove them.
+      To uninstall, first remove your sign-ins and history, then the program:
+        gdmon --uninstall
+        brew uninstall gdmon
     EOS
   end
 
