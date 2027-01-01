@@ -1,7 +1,7 @@
 # The release workflow of aslamanver/textwatcher updates version and sha256.
 cask "textwatcher" do
-  version "1.3"
-  sha256 "21378083de501338c88a7185e834d3ccf1507f6a2276970bb0bb200c173f39e6"
+  version "1.4"
+  sha256 "0107ff60a98e4c855bbd57a7688f941c95f896920a9f5c024448646352f042c2"
 
   url "https://github.com/aslamanver/textwatcher/releases/download/v#{version}/TextWatcher.zip"
   name "TextWatcher"
