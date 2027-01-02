@@ -1,28 +1,28 @@
 class Gdmon < Formula
   desc "Fast, lightweight Google Drive sync CLI with ignore rules and multiple accounts"
   homepage "https://github.com/aslamanver/gdmon"
-  version "0.2.0"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/aslamanver/gdmon/releases/download/v#{version}/gdmon-macos-arm64.tar.gz"
-      sha256 "a325b82b678238eeeb1305d10d4356b76c5b4ea31e725ad3c054fee64e2258a5"
+      sha256 "21238109f4bd219440a318f4ee3c31d078dc6ecb726ba36a132fb9e8b520f374"
     end
     on_intel do
       url "https://github.com/aslamanver/gdmon/releases/download/v#{version}/gdmon-macos-x64.tar.gz"
-      sha256 "d8ca14d2737862428c2f738851f2c1fd32476c07263f61da08173c7276855448"
+      sha256 "891dbba30beb2279f503c4ee9996be302a5a416ea785fa76ecac5d2e8df71e37"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/aslamanver/gdmon/releases/download/v#{version}/gdmon-linux-arm64"
-      sha256 "0e1b7f7a3beae01bc9063a709659209b680826f10fe393ff17f017b5202e5b54"
+      sha256 "d0cea1125e77b424d0fa77dc43985a6faa49170a7424d734c7f030694972adf8"
     end
     on_intel do
       url "https://github.com/aslamanver/gdmon/releases/download/v#{version}/gdmon-linux-x64"
-      sha256 "8c4219bc9cfb62ffa4a106c7ba57ed943bcc47ed1f40257b2f08b7db4b3fd374"
+      sha256 "78a4044f58667c6130c090efa7986c7aac070727b6e3f9e560260b2326ec2a53"
     end
   end
 
